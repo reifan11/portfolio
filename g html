@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liuvurs - Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Liuvurs<span class="Dev">Dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn btn-primary">Let's Talk</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="greeting">👋 Hello there!</p>
+                <h1>I'm <span class="typing-text">Netact</span></h1>
+                <h2 class="tagline"></h2>
+                <p class="description">
+                    a student who is full of enthusiasm in developing his abilities in the field of technology in the era of modernization.
+                </p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>5+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>1.5</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>5+</h3>
+                        <p>proficient in the field</p>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">contact Me →</button>
+                    <button class="btn btn-secondary">Download CV</button>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="everknight-evernight.gif" alt="reifansyahtaufiqalhakim">
+                <div class="feature-badges">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="logo.jpg.jpg" alt="Netact">
+                    <div class="experience-badge">1.5<br>Years<br>Experience</div>
+                </div>
+                <div class="about-text">
+                    <p>I'm an intermediate web developer who is always looking for new designs or ideas that exist in modern times with a strong foundation in frond-end and back-end technologies  .</p>
+                    <p>I specialize in creating responsive, user-friendly websites and web applications using modern frameworks and libraries. My approach combines technical expertise with creative problem-solving to deliver solutions that not only look great but also perform exceptionally.</p>
+                    <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community through my blog and social media.</p>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Education</h4>
+                            <p>junior high school</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Location</h4>
+                            <p>serang, Indonesia</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>Experience</h4>
+                            <p>1.5 Years In Web Development</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary">Download CV</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML5</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS3</span>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                        <div class="progress-bar"><div class="progress" style="width: 5%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <span>Express.js</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Editing</h3>
+                    <div class="skill-item">
+                        <i class="fas fa-t"></i>
+                        <span>typograph</span>
+                        <div class="progress-bar"><div class="progress" style="width: 34%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-m"></i>
+                        <span>motion graph</span>
+                        <div class="progress-bar"><div class="progress" style="width: 79%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-3"></i>
+                        <span>3d edit</span>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>DevOps & Tools</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                        <div class="progress-bar"><div class="progress" style="width: 20%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-linux"></i>
+                        <span>linux</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-code"></i>
+                        <span>VS Code</span>
+                        <div class="progress-bar"><div class="progress" style="width: 34%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>UI/UX Design</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-figma"></i>
+                        <span>Figma</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fas fa-palette"></i>
+                        <span>adobade XD</span>
+                        <div class="progress-bar"><div class="progress" style="width: 63%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Responsive</span>
+                        <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>create script</h3>
+                    <div class="skill-item">
+                        <i class="fas fa-bug"></i>
+                        <span>bug</span>
+                        <div class="progress-bar"><div class="progress" style="width: 10%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-robot"></i>
+                        <span>bot</span>
+                        <div class="progress-bar"><div class="progress" style="width: 45%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-tint"></i>
+                        <span>spam</span>
+                        <div class="progress-bar"><div class="progress" style="width: 25%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Frontend Development</h3>
+                    <p>Creating responsive and interactive user interfaces using modern web technologies like HTML5, CSS3, and JavaScript.</p>
+                    <div class="service-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>Backend Development</h3>
+                    <p>Building robust server-side applications and APIs with Node.js, Python, and Express.js for scalable solutions.</p>
+                    <div class="service-tags">
+                        <span>Node.js</span>
+                        <span>Python</span>
+                        <span>Express.js</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive and beautiful user interfaces that provide exceptional user experiences. I focus on usability, accessibility, and visual appeal.</p>
+                    <div class="service-tags">
+                        <span>User-Centered</span>
+                        <span>Modern Design</span>
+                        <span>Accessibility</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile App Development</h3>
+                    <p>Developing cross-platform mobile applications using React Native and native technologies for Android and iOS.</p>
+                    <div class="service-tags">
+                        <span>React Native</span>
+                        <span>Android</span>
+                        <span>iOS</span>
+                    </div>
+                </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="1.jpg" alt="E-commerce Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Platform</h3>
+                        <p>A full-stack e-commerce solution built with React, Node.js, and MongoDB. Features include user authentication, payment processing, and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Task+Management+App" alt="Task Management App">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Weather+Dashboard" alt="Weather Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>An interactive weather dashboard with location-based forecasts, weather maps, and historical data visualization.</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>Chart.js</span>
+                            <span>OpenWeather API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Portfolio+Website" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern, responsive portfolio website showcasing creative work with smooth animations and interactive elements.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>GSAP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Blog+Platform" alt="Blog Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Blog Platform</h3>
+                        <p>A full-featured blog platform with CMS capabilities, user management, and SEO optimization features.</p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>Prisma</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Social+Media+Dashboard" alt="Social Media Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-eye"></i></a>
+                            <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Social Media Dashboard</h3>
+                        <p>A comprehensive social media management dashboard with analytics, scheduling, and multi-platform integration.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>D3.js</span>
+                            <span>Express.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>asep@example.com</p>
+                            <a href="mailto:asep@example.com">Send Email</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <p>+62 123 456 7890</p>
+                            <a href="tel:+621234567890">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>Bandung, Indonesia</p>
+                            <a href="https://maps.google.com/?q=Bandung,Indonesia" target="_blank">View on Map</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <p>+62 123 456 7890</p>
+                            <a href="https://wa.me/621234567890" target="_blank">Send Message</a>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Your Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Gustiawan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification">
+        <i class="fas fa-check-circle"></i>
+        Thank you for your message! I will get back to you soon.
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

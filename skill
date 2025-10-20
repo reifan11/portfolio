@@ -1,0 +1,153 @@
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="logo.jpg.jpg" alt="Netact">
+                    <div class="experience-badge">1.5<br>Years<br>Experience</div>
+                </div>
+                <div class="about-text">
+                    <p>I'm an intermediate web developer who is always looking for new designs or ideas that exist in modern times with a strong foundation in frond-end and back-end technologies  .</p>
+                    <p>I specialize in creating responsive, user-friendly websites and web applications using modern frameworks and libraries. My approach combines technical expertise with creative problem-solving to deliver solutions that not only look great but also perform exceptionally.</p>
+                    <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community through my blog and social media.</p>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Education</h4>
+                            <p>junior high school</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Location</h4>
+                            <p>serang, Indonesia</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>Experience</h4>
+                            <p>1.5 Years In Web Development</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary">Download CV</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML5</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS3</span>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                        <div class="progress-bar"><div class="progress" style="width: 5%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <span>Express.js</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database Management</h3>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MongoDB</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>MySQL</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database"></i>
+                        <span>PostgreSQL</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>DevOps & Tools</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                        <div class="progress-bar"><div class="progress" style="width: 20%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-docker"></i>
+                        <span>Docker</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-code"></i>
+                        <span>VS Code</span>
+                        <div class="progress-bar"><div class="progress" style="width: 34%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>UI/UX Design</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-figma"></i>
+                        <span>Figma</span>
+                        <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fas fa-palette"></i>
+                        <span>adobade XD</span>
+                        <div class="progress-bar"><div class="progress" style="width: 63%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Responsive</span>
+                        <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Mobile Development</h3>
+                    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <span>React Native</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-android"></i>
+                        <span>Android</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-apple"></i>
+                        <span>iOS</span>
+                        <div class="progress-bar"><div class="progress" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>

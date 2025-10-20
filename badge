@@ -1,0 +1,11 @@
+            <div class="hero-image">
+                <img src="everknight-evernight.gif" alt="Asep">
+                <div class="feature-badges">
+                    <div class="badge"><i class="fas fa-code"></i> Clean Code</div>
+                    <div class="badge"><i class="fas fa-mobile-alt"></i> Responsive</div>
+                    <div class="badge"><i class="fas fa-bolt"></i> Fast Loading</div>
+                </div>
+            </div>
+        </div>
+        
+        bagian bingkai satu 
